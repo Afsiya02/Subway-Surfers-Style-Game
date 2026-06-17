@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endless Runner Pro</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="game">
+
+<div class="road"></div>
+
+<div class="ui">
+
+<div>🏆 <span id="score">0</span></div>
+
+<div>🪙 <span id="coins">0</span></div>
+
+<div>⚡ <span id="speed">1</span></div>
+
+</div>
+
+<div id="player" class="player">
+🏃
+</div>
+
+<div id="gameover" class="gameover">
+
+<h1>💀 Game Over</h1>
+
+<h2 id="final"></h2>
+
+<br>
+
+<button onclick="location.reload()">
+Play Again
+</button>
+
+</div>
+
+<div class="controls">
+
+<button onclick="moveLeft()">
+⬅️
+</button>
+
+<button onclick="moveRight()">
+➡️
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
